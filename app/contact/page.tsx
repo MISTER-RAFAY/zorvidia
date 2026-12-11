@@ -1,0 +1,23 @@
+import type { Metadata } from "next";
+import Contact from "@/components/Contact";
+import { siteConfig } from "@/config/site";
+
+export const metadata: Metadata = {
+  title: "Contact | Zorvidia",
+  description: "Request a free quote for off-page SEO and link building.",
+};
+
+export default async function ContactPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ founder?: string }>;
+}) {
+  const { founder } = await searchParams;
+  const match = siteConfig.founders.find((f) => f.slug === founder);
+
+  return (
+    <main className="pt-6">
+      <Contact founder={match?.name} />
+    </main>
+  );
+}
