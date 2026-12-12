@@ -1,4 +1,5 @@
 import { Resend } from "resend";
+import { siteConfig } from "@/config/site";
 
 const resend = new Resend(process.env.RESEND_API_KEY);
 
@@ -20,9 +21,14 @@ export async function POST(request: Request) {
       );
     }
 
+    // Founder ki email server pe config se dhoondo.
+    // Browser se aayi email par kabhi bharosa nahi karte.
+    const target = siteConfig.founders.find((f) => f.name === String(founder));
+    const to = target?.email || process.env.CONTACT_TO_EMAIL!;
+
     const { error } = await resend.emails.send({
-      from: "Zorvidia <onboarding@resend.dev>",
-      to: process.env.CONTACT_TO_EMAIL!,
+      from: "Zorvidia <contact@zorvidia.net>",
+      to,
       replyTo: String(email),
       subject: `New enquiry from ${String(name).slice(0, 80)}${founder ? ` (for ${String(founder).slice(0, 60)})` : ""}`,
       text: [
