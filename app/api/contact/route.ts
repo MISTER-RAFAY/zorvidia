@@ -27,7 +27,7 @@ export async function POST(request: Request) {
     const to = target?.email || process.env.CONTACT_TO_EMAIL!;
 
     const { error } = await resend.emails.send({
-      from: "Zorvidia <contact@zorvidia.net>",
+      from: "Zorvidia Website <noreply@zorvidia.net>",
       to,
       replyTo: String(email),
       subject: `New enquiry from ${String(name).slice(0, 80)}${founder ? ` (for ${String(founder).slice(0, 60)})` : ""}`,

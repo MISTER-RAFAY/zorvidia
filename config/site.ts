@@ -3,7 +3,7 @@ export const siteConfig = {
   tagline: "Build Authority. Win Google.",
   description:
     "Off-page SEO agency: guest posting, niche edits, link building, digital PR and local SEO.",
-  email: "misterrafay@zorvidia.net",
+  email: "contact@zorvidia.net",
   founders: [
     {
       slug: "rafya",
