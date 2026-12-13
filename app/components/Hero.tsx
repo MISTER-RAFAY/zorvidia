@@ -1,7 +1,5 @@
 import Link from "next/link";
-
-const VIDEO =
-  "https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260818_072341_50851634-bbc3-4c33-9acc-7647d4db44aa.mp4";
+import HeroVideo from "./HeroVideo";
 
 const d = (delay: string, duration?: string) =>
   ({ "--d": delay, ...(duration ? { animationDuration: duration } : {}) }) as React.CSSProperties;
@@ -10,16 +8,7 @@ export default function Hero() {
   return (
     <section id="top" className="relative -mt-[72px] flex min-h-[100svh] flex-col overflow-hidden bg-black">
       {/* Background video, 100% opacity, koi overlay nahi */}
-      <video
-        className="absolute inset-0 h-full w-full object-cover"
-        src={VIDEO}
-        autoPlay
-        muted
-        loop
-        playsInline
-        preload="auto"
-        aria-hidden="true"
-      />
+      <HeroVideo src="/hero.mp4" />
 
       <div className="relative z-10 flex flex-1 flex-col pt-[72px]">
         {/* Bottom-centered copy */}
