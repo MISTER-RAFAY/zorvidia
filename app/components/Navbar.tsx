@@ -8,22 +8,11 @@ type Item = { href: string; label: string; icon: string };
 
 const icons: Record<string, string> = {
   users: "M16 20v-1a4 4 0 00-4-4H7a4 4 0 00-4 4v1M9.5 11a3.5 3.5 0 100-7 3.5 3.5 0 000 7zM21 20v-1a4 4 0 00-3-3.9M16 4.1a3.5 3.5 0 010 6.8",
-  news: "M5 4h11a2 2 0 012 2v14H7a2 2 0 01-2-2V4zM18 8h2v10a2 2 0 01-2 2M9 8h5M9 12h5M9 16h3",
-  mic: "M12 15a3 3 0 003-3V6a3 3 0 00-6 0v6a3 3 0 003 3zM19 11a7 7 0 01-14 0M12 18v3",
   mail: "M4 6h16v12H4zM4 7l8 6 8-6",
-  chart: "M4 20V10M10 20V4M16 20v-8M22 20H2",
-  report: "M7 3h8l4 4v14H7zM15 3v4h4M10 12h6M10 16h6",
 };
-
-const caseLinks: Item[] = [
-  { href: "/case-studies", label: "All Case Studies", icon: "chart" },
-  { href: "/case-studies#reporting", label: "How We Report", icon: "report" },
-];
 
 const companyLinks: Item[] = [
   { href: "/about", label: "About Us", icon: "users" },
-  { href: "/newsroom", label: "Newsroom", icon: "news" },
-  { href: "/speaking", label: "Speaking", icon: "mic" },
   { href: "/contact", label: "Contact Us", icon: "mail" },
 ];
 
@@ -107,17 +96,6 @@ export default function Navbar() {
           <div className="hidden items-center gap-2 lg:flex">
             <Link href="/services" className="lm-pill">Services</Link>
 
-            <div className="group relative">
-              <button className="lm-pill">Case Studies<Chevron /></button>
-              <div className={`${dropShow} left-1/2 w-64 -translate-x-1/2`}>
-                <div className={panel}>
-                  {caseLinks.map((i) => (
-                    <DropItem key={i.href} item={i} />
-                  ))}
-                </div>
-              </div>
-            </div>
-
             <Link href="/blog" className="lm-pill">Blog</Link>
             <Link href="/faq" className="lm-pill">FAQ</Link>
 
@@ -183,7 +161,6 @@ export default function Navbar() {
             <Link href="/services" onClick={close} className="lm-pill lm-pill-lg">Services</Link>
 
             {[
-              { id: "case", label: "Case Studies", items: caseLinks },
               { id: "company", label: "Company", items: companyLinks },
             ].map((g) => (
               <div key={g.id} className="flex flex-col gap-2">

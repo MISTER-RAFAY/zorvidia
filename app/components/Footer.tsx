@@ -19,8 +19,6 @@ const columns = [
     links: [
       { label: "Blog", href: "/blog" },
       { label: "FAQ", href: "/faq" },
-      { label: "Case Studies", href: "/case-studies" },
-      { label: "How We Report", href: "/case-studies#reporting" },
     ],
     more: { label: "All Articles", href: "/blog" },
   },
@@ -29,8 +27,6 @@ const columns = [
     links: [
       { label: "About Us", href: "/about" },
       { label: "Meet the Founders", href: "/founders" },
-      { label: "Newsroom", href: "/newsroom" },
-      { label: "Speaking", href: "/speaking" },
       { label: "Contact", href: "/contact" },
     ],
   },
