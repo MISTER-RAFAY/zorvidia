@@ -95,11 +95,10 @@ export const siteConfig = {
     quote: string;
     points: { title: string; text: string }[];
   }[],
-  // Jab social accounts ban jayein tab yahan add karna. Khali ho to footer mein kuch nahi dikhega.
   socials: {
-    facebook: "",   // jaise "https://facebook.com/zorvidia"
-    instagram: "",  // jaise "https://instagram.com/zorvidia"
-    x: "",          // jaise "https://x.com/zorvidia"
-    whatsapp: "",   // sirf number, country code ke saath, + ke bagair: "923001234567"
+    facebook: "https://www.facebook.com/profile.php?id=61597781905051",
+    instagram: "https://www.instagram.com/zorvidia/",
+    x: "https://x.com/zorvidia",
+    whatsapp: "",
   },
 };
