@@ -99,6 +99,7 @@ export const siteConfig = {
     facebook: "https://www.facebook.com/profile.php?id=61597781905051",
     instagram: "https://www.instagram.com/zorvidia/",
     x: "https://x.com/zorvidia",
+    trustpilot: "https://www.trustpilot.com/review/zorvidia.net",
     whatsapp: "",
   },
 };

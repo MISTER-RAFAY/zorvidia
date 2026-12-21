@@ -154,6 +154,16 @@ export default function Footer() {
                   {icons[item.key]}
                 </a>
               ))}
+              {s.trustpilot && (
+                <a
+                  href={s.trustpilot}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center px-2 text-sm font-medium text-zinc-300 transition hover:text-white"
+                >
+                  Trustpilot
+                </a>
+              )}
             </div>
           ) : (
             <span className="hidden w-10 md:block" />
