@@ -6,7 +6,7 @@ export const siteConfig = {
   email: "contact@zorvidia.net",
   founders: [
     {
-      slug: "rafya",
+      slug: "rafay",
       name: "Malik Rafay",
       role: "Founder",
       bio: "Founder of Zorvidia, focused on off-page SEO and link building.",

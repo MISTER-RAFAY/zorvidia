@@ -296,7 +296,8 @@ export async function POST(request: Request) {
   const website = parsedBody.value.website.replace(/[\r\n]/g, "").trim();
   const service = parsedBody.value.service.replace(/[\r\n]/g, "").trim();
   const message = parsedBody.value.message.trim().replace(/\r\n?/g, "\n");
-  const founder = parsedBody.value.founder.trim();
+  const rawFounder = parsedBody.value.founder.trim();
+  const founder = rawFounder === "rafya" ? "rafay" : rawFounder;
 
   if (
     name.length < 2 ||

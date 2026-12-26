@@ -10,6 +10,11 @@ const nextConfig: NextConfig = {
         destination: "https://zorvidia.net/:path*",
         permanent: true,
       },
+      {
+        source: "/founders/rafya",
+        destination: "/founders/rafay",
+        permanent: true,
+      },
     ];
   },
   reactCompiler: true,

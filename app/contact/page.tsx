@@ -13,7 +13,8 @@ export default async function ContactPage({
 }: {
   searchParams: Promise<{ founder?: string }>;
 }) {
-  const { founder } = await searchParams;
+  const { founder: rawFounder } = await searchParams;
+  const founder = rawFounder === "rafya" ? "rafay" : rawFounder;
   const match = siteConfig.founders.find((f) => f.slug === founder);
 
   return (
