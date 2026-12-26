@@ -17,6 +17,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: `${f.name} | Zorvidia`,
     description: `${f.name}, ${f.role} at ${siteConfig.name}.`,
+    alternates: { canonical: `/founders/${f.slug}` },
   };
 }
 

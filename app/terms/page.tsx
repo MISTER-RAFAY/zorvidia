@@ -4,6 +4,7 @@ import { siteConfig } from "@/config/site";
 export const metadata: Metadata = {
   title: "Terms & Conditions | Zorvidia",
   description: "The terms that apply when you use Zorvidia's website and services.",
+  alternates: { canonical: "/terms" },
 };
 
 export default function TermsPage() {

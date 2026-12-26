@@ -5,6 +5,7 @@ import { getAllPosts, formatDate } from "@/lib/blog";
 export const metadata: Metadata = {
   title: "Blog | Zorvidia",
   description: "Off-page SEO guides and tips from Zorvidia.",
+  alternates: { canonical: "/blog" },
 };
 
 export default function BlogPage() {

@@ -5,6 +5,7 @@ import { siteConfig } from "@/config/site";
 export const metadata: Metadata = {
   title: "Contact | Zorvidia",
   description: "Request a free quote for off-page SEO and link building.",
+  alternates: { canonical: "/contact" },
 };
 
 export default async function ContactPage({

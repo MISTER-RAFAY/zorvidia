@@ -4,6 +4,7 @@ import { siteConfig } from "@/config/site";
 export const metadata: Metadata = {
   title: "Privacy Policy | Zorvidia",
   description: "How Zorvidia collects and uses your information.",
+  alternates: { canonical: "/privacy-policy" },
 };
 
 export default function PrivacyPage() {

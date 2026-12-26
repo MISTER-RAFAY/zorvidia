@@ -13,7 +13,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const post = getPost(slug);
   if (!post) return {};
-  return { title: `${post.title} | Zorvidia`, description: post.description };
+  return {
+    title: `${post.title} | Zorvidia`,
+    description: post.description,
+    alternates: { canonical: `/blog/${post.slug}` },
+  };
 }
 
 export default async function PostPage({ params }: Props) {

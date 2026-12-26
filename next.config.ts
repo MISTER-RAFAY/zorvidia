@@ -2,6 +2,16 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   /* config options here */
+  async redirects() {
+    return [
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.zorvidia.net" }],
+        destination: "https://zorvidia.net/:path*",
+        permanent: true,
+      },
+    ];
+  },
   reactCompiler: true,
   experimental: {
     turbopackPluginRuntimeStrategy: "workerThreads",

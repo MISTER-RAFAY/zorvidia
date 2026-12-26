@@ -4,6 +4,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "About Us | Zorvidia",
   description: "Zorvidia is a focused off-page SEO agency building authority through safe, relevant links.",
+  alternates: { canonical: "/about" },
 };
 
 const principles = [
