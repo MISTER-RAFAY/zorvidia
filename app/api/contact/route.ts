@@ -17,6 +17,7 @@ const allowedServices = new Set([
   "Link Building Packages",
   "Digital PR",
   "Local SEO & Citations",
+  "Not sure yet",
   "Other",
 ]);
 const allowedFounderSlugs = new Set([
@@ -279,11 +280,10 @@ export async function POST(request: Request) {
 
   const now = Date.now();
   const elapsed = now - startedAt;
-  if (
-    elapsed < 2500 ||
-    elapsed > 2 * 60 * 60 * 1000 ||
-    startedAt > now + 60_000
-  ) {
+  if (elapsed > 2 * 60 * 60 * 1000 || startedAt > now + 60_000) {
+    return jsonError("Please refresh the page and try again.", 400);
+  }
+  if (elapsed < 2500) {
     return Response.json({ ok: true });
   }
 
