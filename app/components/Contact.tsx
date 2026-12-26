@@ -8,16 +8,22 @@ const serviceOptions = [
   "Link Building Packages",
   "Digital PR",
   "Local SEO & Citations",
-  "Not sure yet",
 ];
 
 const inputClass =
   "w-full rounded-xl border border-white/10 bg-zinc-900/60 px-4 py-3 text-white placeholder-zinc-500 outline-none transition focus:border-violet-500";
 
-export default function Contact({ founder }: { founder?: string }) {
+export default function Contact({
+  founder,
+  founderName,
+}: {
+  founder?: string;
+  founderName?: string;
+}) {
   const [status, setStatus] = useState<
     "idle" | "loading" | "success" | "error"
   >("idle");
+  const [startedAt] = useState(() => Date.now());
 
   async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -30,7 +36,7 @@ export default function Contact({ founder }: { founder?: string }) {
       const res = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(data),
+        body: JSON.stringify({ ...data, startedAt }),
       });
       if (!res.ok) throw new Error("Request failed");
       form.reset();
@@ -55,11 +61,18 @@ export default function Contact({ founder }: { founder?: string }) {
           onSubmit={handleSubmit}
           className="mt-10 space-y-4 rounded-2xl border border-white/10 bg-zinc-900/50 p-6 backdrop-blur sm:p-8"
         >
-          {founder && (
+          <input type="hidden" name="founder" value={founder ?? ""} />
+          <input
+            name="company"
+            tabIndex={-1}
+            autoComplete="off"
+            aria-hidden="true"
+            className="hidden"
+          />
+          {founderName && (
             <>
-              <input type="hidden" name="founder" value={founder} />
               <p className="rounded-xl border border-violet-500/30 bg-violet-500/10 px-4 py-3 text-sm text-violet-200">
-                You are contacting <strong className="text-white">{founder}</strong>{" "}
+                You are contacting <strong className="text-white">{founderName}</strong>{" "}
                 directly.
               </p>
             </>
@@ -88,7 +101,7 @@ export default function Contact({ founder }: { founder?: string }) {
 
           <select
             name="service"
-            defaultValue="Not sure yet"
+            defaultValue="Other"
             className={`${inputClass} [color-scheme:dark]`}
           >
             {serviceOptions.map((option) => (
@@ -96,6 +109,7 @@ export default function Contact({ founder }: { founder?: string }) {
                 {option}
               </option>
             ))}
+            <option value="Other">Not sure yet</option>
           </select>
 
           <textarea

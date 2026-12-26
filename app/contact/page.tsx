@@ -18,7 +18,7 @@ export default async function ContactPage({
 
   return (
     <main className="pt-6">
-      <Contact founder={match?.name} />
+      <Contact founder={match?.slug} founderName={match?.name} />
     </main>
   );
 }
