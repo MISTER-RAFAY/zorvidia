@@ -34,7 +34,13 @@ export default async function PostPage({ params }: Props) {
         <Link href="/blog" className="text-sm text-violet-400 hover:text-violet-300">
           ← Back to blog
         </Link>
-        <p className="mt-6 text-sm text-violet-300">{formatDate(post.date)}</p>
+        <p className="mt-6 text-sm text-violet-300">
+          {post.author && <>By {post.author} · </>}
+          {formatDate(post.date)}
+          {post.updated && post.updated !== post.date && (
+            <> · Updated {formatDate(post.updated)}</>
+          )}
+        </p>
         <h1 className="mt-2 text-3xl font-bold sm:text-5xl">{post.title}</h1>
         <div
           className="prose-zv mt-8"

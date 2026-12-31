@@ -20,7 +20,7 @@ const lastModified = {
 export default function sitemap(): MetadataRoute.Sitemap {
   const posts = getAllPosts();
   const latestPost = posts
-    .map((post) => new Date(post.date))
+    .map((post) => new Date(post.updated || post.date))
     .filter((d) => !Number.isNaN(d.getTime()))
     .sort((a, b) => b.getTime() - a.getTime())[0];
   const latestPostDate = latestPost ?? lastModified.home;
@@ -65,7 +65,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   );
 
   const blogRoutes: MetadataRoute.Sitemap = posts.map((post) => {
-    const postDate = new Date(post.date);
+    const postDate = new Date(post.updated || post.date);
 
     return {
       url: `${baseUrl}/blog/${post.slug}`,

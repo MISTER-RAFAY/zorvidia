@@ -126,6 +126,8 @@ export function blogPostSchema(post: {
   slug: string;
   title: string;
   date: string;
+  author?: string;
+  updated?: string;
   description: string;
 }): JsonLdObject {
   const url = `${SITE_URL}/blog/${post.slug}`;
@@ -138,10 +140,18 @@ export function blogPostSchema(post: {
         headline: post.title,
         description: post.description,
         datePublished: post.date,
+        dateModified: post.updated || post.date,
         url,
         image: `${SITE_URL}/opengraph-image`,
         inLanguage: "en",
-        author: { "@id": ORG_ID },
+        author: post.author
+          ? {
+              "@type": "Person",
+              "@id": SITE_URL + "/founders/rafay#person",
+              name: post.author,
+              url: SITE_URL + "/founders/rafay",
+            }
+          : { "@id": ORG_ID },
         publisher: { "@id": ORG_ID },
         mainEntityOfPage: url,
       },

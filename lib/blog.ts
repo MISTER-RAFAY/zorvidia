@@ -9,6 +9,8 @@ export type PostMeta = {
   slug: string;
   title: string;
   date: string;
+  author: string;
+  updated: string;
   description: string;
 };
 
@@ -40,6 +42,8 @@ export function getAllPosts(): PostMeta[] {
         slug,
         title: String(data.title ?? slug),
         date: toDate(data.date),
+        author: String(data.author ?? ""),
+        updated: toDate(data.updated) || toDate(data.date),
         description: String(data.description ?? ""),
       };
     })
@@ -55,6 +59,8 @@ export function getPost(slug: string) {
     slug,
     title: String(data.title ?? slug),
     date: toDate(data.date),
+    author: String(data.author ?? ""),
+    updated: toDate(data.updated) || toDate(data.date),
     description: String(data.description ?? ""),
     html: marked.parse(content) as string,
   };
