@@ -16,6 +16,11 @@ export default function HeroVideo({
     if (!video) return;
 
     video.muted = true;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      video.autoplay = false;
+      video.pause();
+      return;
+    }
     const tryPlay = () => {
       video.play().catch(() => {});
     };
@@ -33,11 +38,10 @@ export default function HeroVideo({
     <video
       ref={ref}
       className="absolute inset-0 h-full w-full object-cover"
-      autoPlay
       muted
       loop
       playsInline
-      preload="auto"
+      preload="metadata"
       poster={poster}
       aria-hidden="true"
     >

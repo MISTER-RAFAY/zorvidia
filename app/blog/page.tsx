@@ -4,7 +4,7 @@ import { getAllPosts, formatDate } from "@/lib/blog";
 
 export const metadata: Metadata = {
   title: "Blog | Zorvidia",
-  description: "Off-page SEO guides and tips from Zorvidia.",
+  description: "Practical off-page SEO guides from Zorvidia, written in plain language: guest posting, link building, niche edits, digital PR and local SEO explained simply.",
   alternates: { canonical: "/blog" },
 };
 

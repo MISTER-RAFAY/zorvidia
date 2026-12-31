@@ -3,7 +3,7 @@ import { siteConfig } from "@/config/site";
 
 export const metadata: Metadata = {
   title: "Terms & Conditions | Zorvidia",
-  description: "The terms that apply when you use Zorvidia's website and services.",
+  description: "The terms and conditions that apply when you use Zorvidia's website or hire our off-page SEO services, including scope, reporting and ranking expectations.",
   alternates: { canonical: "/terms" },
 };
 

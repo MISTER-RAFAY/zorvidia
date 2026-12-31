@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!f) return {};
   return {
     title: `${f.name} | Zorvidia`,
-    description: `${f.name}, ${f.role} at ${siteConfig.name}.`,
+    description: `${f.name} is ${f.role === "Founder" ? "the founder" : "a co-founder"} of Zorvidia, our off-page SEO agency. Learn about their role, focus areas and how to contact them directly.`,
     alternates: { canonical: `/founders/${f.slug}` },
   };
 }

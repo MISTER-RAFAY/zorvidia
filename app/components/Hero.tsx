@@ -8,7 +8,7 @@ export default function Hero() {
   return (
     <section id="top" className="relative -mt-[72px] flex min-h-[100svh] flex-col overflow-hidden bg-black">
       {/* Background video, 100% opacity, koi overlay nahi */}
-      <HeroVideo src="/hero.mp4" />
+      <HeroVideo src="/hero.mp4" poster="/hero-poster.jpg" />
 
       <div className="relative z-10 flex flex-1 flex-col pt-[72px]">
         {/* Bottom-centered copy */}

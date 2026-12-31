@@ -3,7 +3,7 @@ import { siteConfig } from "@/config/site";
 
 export const metadata: Metadata = {
   title: "Privacy Policy | Zorvidia",
-  description: "How Zorvidia collects and uses your information.",
+  description: "Read Zorvidia's privacy policy: what information our contact form and Google Analytics collect, how we use it, and the choices you have over your data.",
   alternates: { canonical: "/privacy-policy" },
 };
 

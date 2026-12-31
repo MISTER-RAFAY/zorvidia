@@ -4,7 +4,7 @@ import { siteConfig } from "@/config/site";
 
 export const metadata: Metadata = {
   title: "Contact | Zorvidia",
-  description: "Request a free quote for off-page SEO and link building.",
+  description: "Request a free quote from Zorvidia for guest posting, niche edits, link building, digital PR or local SEO. Tell us about your website and goals to start.",
   alternates: { canonical: "/contact" },
 };
 

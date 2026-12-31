@@ -86,47 +86,81 @@ export default function Contact({
             </>
           )}
           <div className="grid gap-4 sm:grid-cols-2">
+            <div>
+              <label htmlFor="contact-name" className="mb-1.5 block text-sm font-medium text-zinc-300">
+                Your name
+              </label>
+              <input
+                id="contact-name"
+                name="name"
+                required
+                autoComplete="name"
+                placeholder="Your name"
+                className={inputClass}
+              />
+            </div>
+            <div>
+              <label htmlFor="contact-email" className="mb-1.5 block text-sm font-medium text-zinc-300">
+                Email address
+              </label>
+              <input
+                id="contact-email"
+                name="email"
+                type="email"
+                required
+                autoComplete="email"
+                placeholder="Email address"
+                className={inputClass}
+              />
+            </div>
+          </div>
+
+          <div>
+            <label htmlFor="contact-website" className="mb-1.5 block text-sm font-medium text-zinc-300">
+              Your website (optional)
+            </label>
             <input
-              name="name"
-              required
-              placeholder="Your name"
-              className={inputClass}
-            />
-            <input
-              name="email"
-              type="email"
-              required
-              placeholder="Email address"
+              id="contact-website"
+              name="website"
+              inputMode="url"
+              autoComplete="url"
+              placeholder="https://yourwebsite.com"
               className={inputClass}
             />
           </div>
 
-          <input
-            name="website"
-            placeholder="Your website (optional)"
-            className={inputClass}
-          />
-
-          <select
-            name="service"
-            defaultValue={selectedService}
-            className={`${inputClass} [color-scheme:dark]`}
-          >
+          <div>
+            <label htmlFor="contact-service" className="mb-1.5 block text-sm font-medium text-zinc-300">
+              Service you are interested in
+            </label>
+            <select
+              id="contact-service"
+              name="service"
+              defaultValue={selectedService}
+              className={`${inputClass} [color-scheme:dark]`}
+            >
             {serviceOptions.map((option) => (
               <option key={option} value={option}>
                 {option}
               </option>
             ))}
-            <option value="Other">Not sure yet</option>
-          </select>
+              <option value="Other">Not sure yet</option>
+            </select>
+          </div>
 
-          <textarea
-            name="message"
-            required
-            rows={5}
-            placeholder="Tell us about your goals"
-            className={inputClass}
-          />
+          <div>
+            <label htmlFor="contact-message" className="mb-1.5 block text-sm font-medium text-zinc-300">
+              Tell us about your goals
+            </label>
+            <textarea
+              id="contact-message"
+              name="message"
+              required
+              rows={5}
+              placeholder="Tell us about your goals"
+              className={inputClass}
+            />
+          </div>
 
           <button
             type="submit"

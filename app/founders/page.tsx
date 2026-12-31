@@ -5,7 +5,7 @@ import { siteConfig } from "@/config/site";
 
 export const metadata: Metadata = {
   title: "Meet the Founders | Zorvidia",
-  description: "The three founders behind Zorvidia.",
+  description: "Meet the three founders behind Zorvidia, the off-page SEO agency where you talk directly to the people doing your guest posting and link building work.",
   alternates: { canonical: "/founders" },
 };
 

@@ -5,7 +5,7 @@ import { faqPageSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
   title: "FAQ | Zorvidia",
-  description: "Answers to the questions clients ask us most about off-page SEO.",
+  description: "Answers to common questions about Zorvidia's off-page SEO: how guest posting and link building work, what reporting you get, timelines and how to start.",
   alternates: { canonical: "/faq" },
 };
 
