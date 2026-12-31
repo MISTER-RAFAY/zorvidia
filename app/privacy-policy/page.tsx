@@ -12,7 +12,7 @@ export default function PrivacyPage() {
     <main className="px-6 py-20">
       <div className="mx-auto max-w-3xl">
         <h1 className="text-3xl font-bold sm:text-5xl">Privacy Policy</h1>
-        <p className="mt-2 text-sm text-zinc-500">Last updated: December 10, 2026</p>
+        <p className="mt-2 text-sm text-zinc-500">Last updated: December 31, 2026</p>
 
         <div className="prose-zv mt-8">
           <p>
@@ -39,14 +39,49 @@ export default function PrivacyPage() {
           <h2>Service providers</h2>
           <p>
             We use third-party services to run this website, such as a hosting
-            provider and an email delivery service that sends your enquiry to us.
-            These providers process data only to deliver their service.
+            provider, an email delivery service that sends your enquiry to us,
+            and Google Analytics (see &ldquo;Cookies and analytics&rdquo;
+            below). These providers process data only to deliver their service.
           </p>
 
           <h2>Cookies and analytics</h2>
           <p>
-            This website does not currently use advertising cookies. If we add
-            analytics in the future, we will update this page.
+            We use Google Analytics 4, a web analytics service provided by
+            Google, to understand how visitors use this website — for example
+            which pages are visited and how people find us — so we can improve
+            the site. Google Analytics collects information such as the pages
+            you visit, your device and browser type, and your approximate
+            location (such as city or country). It uses cookies (small text
+            files stored in your browser, such as the &ldquo;_ga&rdquo; cookie)
+            to recognise returning visitors and measure visits.
+          </p>
+          <p>
+            We do not use advertising cookies on this website, and we do not
+            sell your personal information. Analytics data is processed by
+            Google as our service provider; how Google handles this data is
+            described in the{" "}
+            <a
+              href="https://policies.google.com/privacy"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Google Privacy Policy
+            </a>
+            .
+          </p>
+          <p>
+            You can block or delete cookies in your browser settings, or stop
+            Google Analytics from collecting data about your visits by
+            installing the{" "}
+            <a
+              href="https://tools.google.com/dlpage/gaoptout"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Google Analytics opt-out browser add-on
+            </a>
+            . Blocking cookies will not stop you from using this website or
+            sending us an enquiry.
           </p>
 
           <h2>How long we keep your data</h2>
