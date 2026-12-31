@@ -4,6 +4,8 @@ export const siteConfig = {
   description:
     "Off-page SEO agency: guest posting, niche edits, link building, digital PR and local SEO.",
   email: "contact@zorvidia.net",
+  // Shown under the contact form. Change this one line to change the promise.
+  replyTime: "1 business day",
   founders: [
     {
       slug: "rafay",

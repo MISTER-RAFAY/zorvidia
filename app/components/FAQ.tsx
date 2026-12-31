@@ -51,7 +51,7 @@ export default function FAQ({
           Frequently Asked <span className="text-gradient">Questions</span>
         </Heading>
         <p className="mx-auto mt-4 max-w-xl text-center text-zinc-400">
-          Hover or tap a question to flip it and read the full answer.
+          Tap, click or use the flip button on a question to read the full answer.
         </p>
 
         <div className="mt-12 grid gap-6 sm:grid-cols-2">
@@ -60,11 +60,12 @@ export default function FAQ({
               key={faq.question}
               color={faq.color}
               className="h-56"
+              label={faq.question}
               front={
                 <div className="flex h-full flex-col justify-between">
                   <h3 className="text-lg font-semibold">{faq.question}</h3>
                   <span className="text-xs text-violet-300">
-                    Hover or tap for the answer ↻
+                    Tap or click for the answer ↻
                   </span>
                 </div>
               }

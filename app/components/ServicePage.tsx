@@ -114,7 +114,7 @@ export default function ServicePage({ service }: { service: Service }) {
 
         <div className="mt-16 rounded-2xl border border-violet-500/30 bg-violet-500/10 p-8 text-center">
           <h2 className="text-2xl font-bold">
-            Ready to talk about {service.name.toLowerCase()}?
+            Ready to talk about {service.name}?
           </h2>
           <p className="mx-auto mt-3 max-w-xl text-zinc-300">
             Tell us about your website and goals. The quote is free, and we

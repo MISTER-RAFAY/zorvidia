@@ -91,20 +91,21 @@ export default function Services({
               className="h-72"
               color={service.color}
               direction="horizontal"
+              label={service.title}
               front={
                 <div className="flex h-full flex-col">
                   <h3 className="text-xl font-semibold">{service.title}</h3>
                   <p className="mt-3 text-zinc-400">{service.description}</p>
                   <span className="mt-auto text-xs text-violet-300">
-                    Hover or tap for details ↻
+                    Tap or click for details ↻
                   </span>
                 </div>
               }
               back={
                 <div className="flex h-full flex-col">
-                  <h3 className="text-lg font-semibold text-white">
+                  <p aria-hidden="true" className="text-lg font-semibold text-white">
                     {service.title}
-                  </h3>
+                  </p>
                   <ul className="mt-3 space-y-1.5 text-sm text-zinc-300">
                     {service.points.map((p) => (
                       <li key={p} className="flex gap-2">

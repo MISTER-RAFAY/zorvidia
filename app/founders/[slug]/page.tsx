@@ -98,6 +98,35 @@ export default async function FounderPage({ params }: Props) {
             </div>
           </div>
         </div>
+
+        <div className="mt-10 rounded-3xl border border-white/10 bg-zinc-900/50 p-8 backdrop-blur">
+          <h2 className="text-xl font-bold">Explore Zorvidia</h2>
+          <p className="mt-2 text-sm text-zinc-400">
+            See how {f.name.split(" ")[0]} and the team can help your website
+            build authority.
+          </p>
+          <ul className="mt-5 flex flex-wrap gap-3">
+            {[
+              ["Guest Posting", "/services/guest-posting"],
+              ["Niche Edits", "/services/niche-edits"],
+              ["Link Building Packages", "/services/link-building-packages"],
+              ["Digital PR", "/services/digital-pr"],
+              ["Local SEO & Citations", "/services/local-seo-citations"],
+              ["All Services", "/services"],
+              ["What Is Off-Page SEO?", "/blog/what-is-off-page-seo"],
+              ["Blog", "/blog"],
+            ].map(([label, href]) => (
+              <li key={href}>
+                <Link
+                  href={href}
+                  className="inline-block rounded-full border border-white/15 bg-white/5 px-5 py-2.5 text-sm font-semibold transition hover:bg-white/10"
+                >
+                  {label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
       </div>
     </main>
   );

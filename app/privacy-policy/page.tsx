@@ -46,7 +46,8 @@ export default function PrivacyPage() {
 
           <h2>Cookies and analytics</h2>
           <p>
-            We use Google Analytics 4, a web analytics service provided by
+            With your consent, we use Google Analytics 4, a web analytics
+            service provided by
             Google, to understand how visitors use this website — for example
             which pages are visited and how people find us — so we can improve
             the site. Google Analytics collects information such as the pages
@@ -70,7 +71,14 @@ export default function PrivacyPage() {
             .
           </p>
           <p>
-            You can block or delete cookies in your browser settings, or stop
+            Google Analytics only runs if you choose &ldquo;Accept&rdquo; on
+            our cookie banner. If you choose &ldquo;Reject&rdquo;, it does not
+            load. Your choice is stored in your browser so we do not ask on
+            every visit, and you can change it any time with the
+            &ldquo;Cookies&rdquo; button on this website.
+          </p>
+          <p>
+            You can also block or delete cookies in your browser settings, or stop
             Google Analytics from collecting data about your visits by
             installing the{" "}
             <a

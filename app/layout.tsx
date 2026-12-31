@@ -9,6 +9,7 @@ import "./globals.css";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import GoogleAnalytics from "./components/GoogleAnalytics";
+import CookieConsent from "./components/CookieConsent";
 import JsonLd from "./components/JsonLd";
 import { siteSchema } from "@/lib/schema";
 
@@ -100,6 +101,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         {children}
         <Footer />
         <GoogleAnalytics />
+        <CookieConsent />
       </body>
     </html>
   );

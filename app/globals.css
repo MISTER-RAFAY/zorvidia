@@ -41,7 +41,7 @@ body {
 }
 /* ---------- Flip card ---------- */
 .flip { perspective: 1200px; }
-.flip:focus { outline: none; }
+.flip-toggle:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
 .flip-inner {
   position: relative;
   height: 100%;
@@ -49,8 +49,7 @@ body {
   transform-style: preserve-3d;
 }
 /* Niche se upar flip */
-.flip:hover .flip-inner,
-.flip:focus-within .flip-inner {
+.flip[data-flipped="true"] .flip-inner {
   transform: rotateX(180deg);
 }
 .flip-face {
@@ -83,8 +82,7 @@ body {
   .flip-inner { transition: none; }
 }
 /* Left-right flip (Services) */
-.flip-x:hover .flip-inner,
-.flip-x:focus-within .flip-inner {
+.flip-x[data-flipped="true"] .flip-inner {
   transform: rotateY(180deg);
 }
 .flip-x .flip-back {

@@ -18,6 +18,25 @@ const nextConfig: NextConfig = {
             value: "camera=(), microphone=(), geolocation=(), payment=()",
           },
           {
+            // Report-only first: browsers log violations in the console
+            // but block nothing. Enforce later by renaming the key to
+            // "Content-Security-Policy" once reports look clean.
+            key: "Content-Security-Policy-Report-Only",
+            value: [
+              "default-src 'self'",
+              "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com",
+              "style-src 'self' 'unsafe-inline'",
+              "img-src 'self' data: https://*.google-analytics.com",
+              "font-src 'self' data:",
+              "connect-src 'self' https://*.google-analytics.com https://www.googletagmanager.com",
+              "media-src 'self'",
+              "frame-ancestors 'self'",
+              "base-uri 'self'",
+              "form-action 'self'",
+              "object-src 'none'",
+            ].join("; "),
+          },
+          {
             key: "Strict-Transport-Security",
             value: "max-age=31536000; includeSubDomains",
           },

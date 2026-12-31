@@ -1,6 +1,8 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
+import { siteConfig } from "@/config/site";
 
 const serviceOptions = [
   "Guest Posting",
@@ -61,8 +63,8 @@ export default function Contact({
           Get Your <span className="text-gradient">Free Quote</span>
         </Heading>
         <p className="mx-auto mt-4 max-w-xl text-center text-zinc-400">
-          Tell us about your website and goals. We will get back to you with a
-          plan and a quote.
+          Tell us about your website and goals. We usually reply within{" "}
+          {siteConfig.replyTime} with a plan and a quote.
         </p>
 
         <form
@@ -172,9 +174,16 @@ export default function Contact({
 
           {status === "success" && (
             <p className="text-center text-emerald-400">
-              Thank you! We received your request and will reply soon.
+              Thank you! We received your request and usually reply within {siteConfig.replyTime}.
             </p>
           )}
+          <p className="text-center text-xs text-zinc-500">
+            We only use your details to reply to this enquiry. See our{" "}
+            <Link href="/privacy-policy" className="underline underline-offset-2 hover:text-white">
+              Privacy Policy
+            </Link>
+            .
+          </p>
           {status === "error" && (
             <p className="text-center text-red-400">
               Something went wrong. Please try again.
