@@ -37,7 +37,7 @@ Nobody can honestly guarantee a number-one ranking. But a clean profile of relev
 
 Guest posting means writing a useful article for another website in your niche, with a natural link back to your site.
 
-The article must help that site's readers first. Weak content written only to place a link will be rejected by good editors — and it should be. Guest posts work best on relevant sites with real traffic and proper editorial standards. See how our [guest posting service](/services/guest-posting) works.
+The article must help that site's readers first. Weak content written only to place a link will be rejected by good editors — and it should be. Guest posts work best on relevant sites with real traffic and proper editorial standards. Our [guest posting guide](/blog/guest-posting-guide) explains the process step by step, and our [guest posting service](/services/guest-posting) page shows how we handle it for clients.
 
 ### 2. Niche Edits (Link Insertions)
 

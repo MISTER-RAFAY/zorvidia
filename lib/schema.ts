@@ -131,6 +131,9 @@ export function blogPostSchema(post: {
   description: string;
 }): JsonLdObject {
   const url = `${SITE_URL}/blog/${post.slug}`;
+  const authorFounder = post.author
+    ? siteConfig.founders.find((f) => f.name === post.author)
+    : undefined;
   return {
     "@context": "https://schema.org",
     "@graph": [
@@ -144,12 +147,12 @@ export function blogPostSchema(post: {
         url,
         image: `${SITE_URL}/opengraph-image`,
         inLanguage: "en",
-        author: post.author
+        author: authorFounder
           ? {
               "@type": "Person",
-              "@id": SITE_URL + "/founders/rafay#person",
-              name: post.author,
-              url: SITE_URL + "/founders/rafay",
+              "@id": `${SITE_URL}/founders/${authorFounder.slug}#person`,
+              name: authorFounder.name,
+              url: `${SITE_URL}/founders/${authorFounder.slug}`,
             }
           : { "@id": ORG_ID },
         publisher: { "@id": ORG_ID },
