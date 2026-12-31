@@ -99,7 +99,7 @@ You can do guest posting yourself if you have time to research sites, pitch edit
 
 Hiring help makes sense when outreach eats your week, or when you want sites checked properly before you spend money. At Zorvidia, guest posting is one of our core services: we check sites by hand, avoid PBNs, and report every live link. See how our [guest posting service](/services/guest-posting) works.
 
-And if a link inside an existing article fits your site better than a new guest post, our [niche edits service](/services/niche-edits) covers that route.
+And if a link inside an existing article fits your site better than a new guest post, our [niche edits service](/services/niche-edits) covers that route — our guide to [niche edits vs guest posts](/blog/niche-edits-vs-guest-posts) helps you choose.
 
 ## Frequently Asked Questions
 

@@ -43,7 +43,7 @@ The article must help that site's readers first. Weak content written only to pl
 
 A niche edit adds your link to an existing, already-published article on a relevant website.
 
-Because the page already exists, it may already have traffic and authority, so your link does not wait for a new article to be indexed. It must still fit the sentence and topic naturally. Explore our [niche edits service](/services/niche-edits) to see how it works.
+Because the page already exists, it may already have traffic and authority, so your link does not wait for a new article to be indexed. It must still fit the sentence and topic naturally. Explore our [niche edits service](/services/niche-edits) to see how it works, and read our comparison of [niche edits vs guest posts](/blog/niche-edits-vs-guest-posts) to decide which fits your site first.
 
 ### 3. Digital PR
 
