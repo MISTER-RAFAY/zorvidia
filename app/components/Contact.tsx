@@ -16,10 +16,16 @@ const inputClass =
 export default function Contact({
   founder,
   founderName,
+  defaultService,
 }: {
   founder?: string;
   founderName?: string;
+  defaultService?: string;
 }) {
+  const selectedService =
+    defaultService && serviceOptions.includes(defaultService)
+      ? defaultService
+      : "Other";
   const [status, setStatus] = useState<
     "idle" | "loading" | "success" | "error"
   >("idle");
@@ -101,7 +107,7 @@ export default function Contact({
 
           <select
             name="service"
-            defaultValue="Other"
+            defaultValue={selectedService}
             className={`${inputClass} [color-scheme:dark]`}
           >
             {serviceOptions.map((option) => (

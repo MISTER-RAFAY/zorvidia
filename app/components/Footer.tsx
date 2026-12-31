@@ -6,11 +6,11 @@ const columns = [
   {
     title: "Services",
     links: [
-      { label: "Guest Posting", href: "/services" },
-      { label: "Niche Edits", href: "/services" },
-      { label: "Link Building Packages", href: "/services" },
-      { label: "Digital PR", href: "/services" },
-      { label: "Local SEO & Citations", href: "/services" },
+      { label: "Guest Posting", href: "/services/guest-posting" },
+      { label: "Niche Edits", href: "/services/niche-edits" },
+      { label: "Link Building Packages", href: "/services/link-building-packages" },
+      { label: "Digital PR", href: "/services/digital-pr" },
+      { label: "Local SEO & Citations", href: "/services/local-seo-citations" },
     ],
     more: { label: "All Services", href: "/services" },
   },

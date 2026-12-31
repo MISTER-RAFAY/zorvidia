@@ -21,6 +21,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/terms`, changeFrequency: "yearly", priority: 0.3 },
   ];
 
+  const serviceRoutes: MetadataRoute.Sitemap = [
+    "guest-posting",
+    "niche-edits",
+    "link-building-packages",
+    "digital-pr",
+    "local-seo-citations",
+  ].map((slug) => ({
+    url: `${baseUrl}/services/${slug}`,
+    changeFrequency: "monthly" as const,
+    priority: 0.8,
+  }));
+
   const founderRoutes: MetadataRoute.Sitemap = siteConfig.founders.map(
     (founder) => ({
       url: `${baseUrl}/founders/${founder.slug}`,
@@ -42,5 +54,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   // Case studies, newsroom and speaking are intentionally excluded while
   // they are "Coming soon" pages with noindex metadata.
-  return [...staticRoutes, ...founderRoutes, ...blogRoutes];
+  return [...staticRoutes, ...serviceRoutes, ...founderRoutes, ...blogRoutes];
 }

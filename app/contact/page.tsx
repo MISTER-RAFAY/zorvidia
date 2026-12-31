@@ -11,15 +11,15 @@ export const metadata: Metadata = {
 export default async function ContactPage({
   searchParams,
 }: {
-  searchParams: Promise<{ founder?: string }>;
+  searchParams: Promise<{ founder?: string; service?: string }>;
 }) {
-  const { founder: rawFounder } = await searchParams;
+  const { founder: rawFounder, service } = await searchParams;
   const founder = rawFounder === "rafya" ? "rafay" : rawFounder;
   const match = siteConfig.founders.find((f) => f.slug === founder);
 
   return (
     <main className="pt-6">
-      <Contact founder={match?.slug} founderName={match?.name} />
+      <Contact founder={match?.slug} founderName={match?.name} defaultService={service} />
     </main>
   );
 }
