@@ -39,13 +39,17 @@ export const faqs = [
   },
 ] as const;
 
-export default function FAQ() {
+export default function FAQ({
+  headingAs: Heading = "h2",
+}: {
+  headingAs?: "h1" | "h2";
+} = {}) {
   return (
     <section id="faq" className="scroll-mt-20 px-6 py-20">
       <div className="mx-auto max-w-5xl">
-        <h2 className="text-center text-3xl font-bold sm:text-4xl">
+        <Heading className="text-center text-3xl font-bold sm:text-4xl">
           Frequently Asked <span className="text-gradient">Questions</span>
-        </h2>
+        </Heading>
         <p className="mx-auto mt-4 max-w-xl text-center text-zinc-400">
           Hover or tap a question to flip it and read the full answer.
         </p>

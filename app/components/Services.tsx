@@ -69,13 +69,17 @@ const services = [
   },
 ] as const;
 
-export default function Services() {
+export default function Services({
+  headingAs: Heading = "h2",
+}: {
+  headingAs?: "h1" | "h2";
+} = {}) {
   return (
     <section id="services" className="scroll-mt-20 px-6 py-20">
       <div className="mx-auto max-w-6xl">
-        <h2 className="text-center text-3xl font-bold sm:text-4xl">
+        <Heading className="text-center text-3xl font-bold sm:text-4xl">
           Our <span className="text-gradient">Services</span>
-        </h2>
+        </Heading>
         <p className="mx-auto mt-4 max-w-2xl text-center text-zinc-400">
           Everything you need to build authority and rank higher on Google.
         </p>

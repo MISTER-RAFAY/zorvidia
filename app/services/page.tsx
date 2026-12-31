@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 export default function ServicesPage() {
   return (
     <main className="pt-6">
-      <Services />
+      <Services headingAs="h1" />
     </main>
   );
 }

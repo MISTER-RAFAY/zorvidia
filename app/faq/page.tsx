@@ -13,7 +13,7 @@ export default function FaqPage() {
   return (
     <main className="pt-6">
       <JsonLd data={faqPageSchema(faqs)} />
-      <FAQ />
+      <FAQ headingAs="h1" />
     </main>
   );
 }

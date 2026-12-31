@@ -17,10 +17,12 @@ export default function Contact({
   founder,
   founderName,
   defaultService,
+  headingAs: Heading = "h2",
 }: {
   founder?: string;
   founderName?: string;
   defaultService?: string;
+  headingAs?: "h1" | "h2";
 }) {
   const selectedService =
     defaultService && serviceOptions.includes(defaultService)
@@ -55,9 +57,9 @@ export default function Contact({
   return (
     <section id="contact" className="scroll-mt-20 px-6 py-20">
       <div className="mx-auto max-w-2xl">
-        <h2 className="text-center text-3xl font-bold sm:text-4xl">
+        <Heading className="text-center text-3xl font-bold sm:text-4xl">
           Get Your <span className="text-gradient">Free Quote</span>
-        </h2>
+        </Heading>
         <p className="mx-auto mt-4 max-w-xl text-center text-zinc-400">
           Tell us about your website and goals. We will get back to you with a
           plan and a quote.
