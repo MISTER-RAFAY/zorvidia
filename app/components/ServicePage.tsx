@@ -1,5 +1,7 @@
 import Link from "next/link";
+import JsonLd from "./JsonLd";
 import { services, type Service } from "@/lib/services";
+import { servicePageSchema } from "@/lib/schema";
 
 export default function ServicePage({ service }: { service: Service }) {
   const others = services.filter((s) => s.slug !== service.slug);
@@ -7,6 +9,7 @@ export default function ServicePage({ service }: { service: Service }) {
 
   return (
     <main className="px-6 py-20">
+      <JsonLd data={servicePageSchema(service)} />
       <div className="mx-auto max-w-4xl">
         <p className="text-sm text-zinc-500">
           <Link href="/services" className="transition hover:text-white">

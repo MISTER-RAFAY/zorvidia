@@ -1,6 +1,6 @@
 import FlipCard from "@/components/FlipCard";
 
-const faqs = [
+export const faqs = [
   {
     question: "How long does it take to see results?",
     color: "violet",

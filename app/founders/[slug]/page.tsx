@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Avatar from "@/components/Avatar";
+import JsonLd from "@/components/JsonLd";
 import { siteConfig } from "@/config/site";
+import { founderPageSchema } from "@/lib/schema";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -30,6 +32,7 @@ export default async function FounderPage({ params }: Props) {
 
   return (
     <main className="px-6 py-16">
+      <JsonLd data={founderPageSchema(f)} />
       <div className="mx-auto max-w-5xl">
         <Link href="/founders" className="text-sm text-zinc-400 hover:text-white">
           ← All founders

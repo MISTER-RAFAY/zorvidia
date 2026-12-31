@@ -9,6 +9,8 @@ import "./globals.css";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import GoogleAnalytics from "./components/GoogleAnalytics";
+import JsonLd from "./components/JsonLd";
+import { siteSchema } from "@/lib/schema";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 const serif = Instrument_Serif({
@@ -93,6 +95,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body
         className={`${inter.variable} ${serif.variable} min-h-full flex flex-col bg-black text-white`}
       >
+        <JsonLd data={siteSchema} />
         <Navbar />
         {children}
         <Footer />

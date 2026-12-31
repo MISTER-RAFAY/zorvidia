@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import JsonLd from "@/components/JsonLd";
 import { getAllPosts, getPost, formatDate } from "@/lib/blog";
+import { blogPostSchema } from "@/lib/schema";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -27,6 +29,7 @@ export default async function PostPage({ params }: Props) {
 
   return (
     <main className="px-6 py-20">
+      <JsonLd data={blogPostSchema(post)} />
       <article className="mx-auto max-w-3xl">
         <Link href="/blog" className="text-sm text-violet-400 hover:text-violet-300">
           ← Back to blog
